@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160d1c">
+<title>A Little Birthday Surprise</title>
+<style>
+:root{--bg:#120b18;--pink:#ff9fca;--cream:#fff2f7;--muted:#d9c4d1;--gold:#f7d99b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#43203e 0,#1b1023 42%,var(--bg) 100%);color:var(--cream);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+button{font:inherit}.stars{position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#ffc6e2 1px,transparent 1px);background-size:83px 83px,137px 137px;background-position:0 0,40px 60px;z-index:0}
+main{position:relative;z-index:1}.screen{min-height:100svh;display:grid;place-items:center;padding:34px 20px;text-align:center}.inner{width:min(760px,100%);margin:auto}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}.hero h1{font-size:clamp(42px,10vw,82px);line-height:.98;margin:22px 0;color:#fff0f7;font-weight:normal}.hero h1 span{color:var(--pink);font-style:italic}.sub{color:var(--muted);font:15px/1.8 Arial,sans-serif;max-width:500px;margin:18px auto 30px}.btn{border:1px solid #ffb5d5;background:linear-gradient(135deg,#ffb5d5,#e879b2);color:#32172b;padding:14px 25px;border-radius:999px;cursor:pointer;box-shadow:0 8px 30px #e879b233;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 35px #e879b255}.heart{font-size:35px;color:var(--pink);animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.18)}}.hidden{display:none!important}
+section.content{padding:75px 20px}.card{background:#ffffff0b;border:1px solid #ffcae322;border-radius:25px;padding:clamp(24px,5vw,48px);backdrop-filter:blur(8px);box-shadow:0 18px 60px #0003}.card h2{font-weight:normal;font-size:clamp(30px,6vw,48px);color:var(--pink);margin:10px 0 20px}.card p{font:15px/2 Arial,sans-serif;color:#f2dce8}.divider{color:var(--gold);letter-spacing:.5em;margin:24px}.memory-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:25px}.memory{min-height:130px;border:1px dashed #ffb5d577;border-radius:16px;display:grid;place-items:center;padding:14px;color:#e8bfd2;font:13px/1.6 Arial,sans-serif;background:#ffffff08}.memory strong{display:block;color:var(--pink);font:italic 20px Georgia}.footer{padding:35px 15px 55px;color:#bfa8b8;font:12px Arial,sans-serif;text-align:center}.reveal{animation:rise .8s both}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:480px){.memory-grid{grid-template-columns:1fr}.memory{min-height:110px}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main>
+<section class="screen hero" id="opening">
+ <div class="inner">
+  <div class="heart">♡</div>
+  <div class="eyebrow">A little something made just for you</div>
+  <h1>Hey, <span id="herNameHero">Beautiful</span>…</h1>
+  <p class="sub">There’s a birthday surprise waiting for you. Even from far away, I wanted to make this moment feel a little closer.</p>
+  <button class="btn" id="openBtn">Open your surprise ✨</button>
+ </div>
+</section>
+<div id="surprise" class="hidden">
+ <section class="screen">
+  <div class="inner reveal">
+   <div class="eyebrow">Today is all about you</div>
+   <h1 style="font-size:clamp(48px,11vw,90px);font-weight:normal;margin:24px 0">Happy Birthday,<br><span style="color:var(--pink);font-style:italic" id="herNameTitle">My favourite person</span> ♡</h1>
+   <p class="sub">If I could, I’d be right there beside you to celebrate. For now, let this little page carry a piece of my love across the distance.</p>
+   <div class="divider">✦　♡　✦</div>
+   <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">A message for you ↓</button>
+  </div>
+ </section>
+ <section class="content" id="letter"><div class="inner card reveal">
+  <div class="eyebrow">A note from me to you</div>
+  <h2>To the birthday girl</h2>
+  <p>Happy Birthday, <span class="herNameInline">my dear</span>. I hope this new year of your life brings you peaceful days, genuine smiles, beautiful surprises, and everything your heart has been quietly wishing for.</p>
+  <p>Distance means I can’t be there for every little moment, but it doesn’t make today any less special to me. I’m cheering for you from here, wishing I could see your smile when you read this.</p>
+  <p>Thank you for being someone worth celebrating. Enjoy your day, take lots of pictures, eat something delicious, and remember that someone far away is thinking of you today.</p>
+  <div class="divider">With love, always ♡</div>
+ </div></section>
+ <section class="content"><div class="inner card reveal">
+  <div class="eyebrow">A little reminder</div><h2>Until we celebrate together…</h2>
+  <p>One day, there won’t be a screen between us on your birthday. Until then, let’s collect little moments, keep making memories, and look forward to the day we can celebrate side by side.</p>
+  <div class="heart">♡</div>
+ </div></section>
+ <section class="content"><div class="inner card reveal">
+  <div class="eyebrow">Our little memory corner</div><h2>Moments to add later</h2>
+  <p>This space is ready for your favourite photos together. The photo slots are placeholders for now.</p>
+  <div class="memory-grid">
+   <div class="memory"><div><strong>Memory 01</strong>Add a favourite photo here later</div></div>
+   <div class="memory"><div><strong>Memory 02</strong>A moment you never want to forget</div></div>
+   <div class="memory"><div><strong>Memory 03</strong>Your favourite picture together</div></div>
+   <div class="memory"><div><strong>Memory 04</strong>Another little piece of your story</div></div>
+  </div>
+ </div></section>
+ <section class="screen"><div class="inner reveal">
+  <div class="heart">♡</div><div class="eyebrow">One last thing</div>
+  <h1 style="font-size:clamp(40px,9vw,76px);font-weight:normal">Make a wish,<br><span style="color:var(--pink);font-style:italic">birthday girl.</span></h1>
+  <p class="sub">May this year be kind to you. Happy Birthday once again. ❤️</p>
+  <button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Read it again ↺</button>
+ </div></section>
+</div>
+<div class="footer">Made with care, from a little far away. ♡</div>
+</main>
+<script>
+/* EDIT LATER: replace the text inside the quotes with her name and your preferred wording. */
+const HER_NAME = "Beautiful";
+document.getElementById("herNameHero").textContent = HER_NAME;
+document.getElementById("herNameTitle").textContent = HER_NAME;
+document.querySelectorAll(".herNameInline").forEach(el => el.textContent = HER_NAME);
+document.getElementById("openBtn").addEventListener("click",()=>{
+ document.getElementById("surprise").classList.remove("hidden");
+ document.getElementById("surprise").scrollIntoView({behavior:"smooth"});
+});
+</script>
+</body>
+</html>
